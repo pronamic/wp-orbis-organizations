@@ -50,7 +50,7 @@ $get_meta = static function ( string $key ): string {
 						$city     = $get_meta( '_orbis_city' );
 
 						$website = $get_meta( '_orbis_website' );
-						$email   = $get_meta( '_orbis_email' );
+						$email   = (string) \get_post_meta( (int) \get_the_ID(), '_orbis_contact_email', true );
 
 						?>
 

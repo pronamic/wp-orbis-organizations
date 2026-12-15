@@ -72,9 +72,13 @@ final class AdminOrganizationPostType {
 					);
 				}
 
-				$email = $this->get_meta( $post_id, '_orbis_email' );
+				$email_addresses = \get_post_meta( $post_id, '_orbis_contact_email', false );
 
-				if ( '' !== $email ) {
+				foreach ( \is_array( $email_addresses ) ? $email_addresses : [] as $email ) {
+					if ( ! \is_string( $email ) ) {
+						continue;
+					}
+
 					$links[] = \sprintf(
 						'<a href="%s" target="_blank">%s</a>',
 						\esc_url( 'mailto:' . $email ),
@@ -172,7 +176,6 @@ final class AdminOrganizationPostType {
 		$fields = [
 			'_orbis_kvk_number'        => \sanitize_text_field( ... ),
 			'_orbis_vat_number'        => \sanitize_text_field( ... ),
-			'_orbis_email'             => \sanitize_email( ... ),
 			'_orbis_accounting_email'  => \sanitize_email( ... ),
 			'_orbis_invoice_email'     => \sanitize_email( ... ),
 			'_orbis_invoice_reference' => \sanitize_textarea_field( ... ),

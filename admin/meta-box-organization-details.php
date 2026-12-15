@@ -29,7 +29,6 @@ $orbis_id = $get_meta( '_orbis_organization_id' );
 $kvk_number = $get_meta( '_orbis_kvk_number' );
 $vat_number = $get_meta( '_orbis_vat_number' );
 
-$email             = $get_meta( '_orbis_email' );
 $accounting_email  = $get_meta( '_orbis_accounting_email' );
 $invoice_email     = $get_meta( '_orbis_invoice_email' );
 $invoice_reference = $get_meta( '_orbis_invoice_reference' );
@@ -73,14 +72,6 @@ $linkedin = $get_meta( '_orbis_linkedin' );
 			</th>
 			<td>
 				<input id="orbis_organization_vat_number" name="_orbis_vat_number" value="<?php echo \esc_attr( $vat_number ); ?>" type="text" size="20" />
-			</td>
-		</tr>
-		<tr>
-			<th scope="row">
-				<label for="orbis_organization_email"><?php \esc_html_e( 'E-Mail', 'orbis-organizations' ); ?></label>
-			</th>
-			<td>
-				<input id="orbis_organization_email" name="_orbis_email" value="<?php echo \esc_attr( $email ); ?>" type="email" size="42" />
 			</td>
 		</tr>
 		<tr>

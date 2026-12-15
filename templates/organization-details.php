@@ -23,7 +23,8 @@ $get_meta = static function ( string $key ): string {
 $kvk_number = $get_meta( '_orbis_kvk_number' );
 $vat_number = $get_meta( '_orbis_vat_number' );
 
-$email   = $get_meta( '_orbis_email' );
+$email_addresses = \get_post_meta( (int) \get_the_ID(), '_orbis_contact_email', false );
+
 $website = $get_meta( '_orbis_website' );
 
 $address  = $get_meta( '_orbis_address' );
@@ -60,11 +61,15 @@ $iban = $get_meta( '_orbis_iban' );
 
 	<?php endif; ?>
 
-	<?php if ( '' !== $email ) : ?>
+	<?php if ( [] !== $email_addresses ) : ?>
 
 		<dt><?php \esc_html_e( 'E-Mail', 'orbis-organizations' ); ?></dt>
 		<dd>
-			<a href="<?php echo \esc_url( 'mailto:' . $email ); ?>"><?php echo \esc_html( $email ); ?></a>
+			<?php foreach ( $email_addresses as $email ) : ?>
+
+				<a href="<?php echo \esc_url( 'mailto:' . $email ); ?>"><?php echo \esc_html( $email ); ?></a><br />
+
+			<?php endforeach; ?>
 		</dd>
 
 	<?php endif; ?>

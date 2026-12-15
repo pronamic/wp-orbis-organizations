@@ -44,7 +44,7 @@ if ( $query->have_posts() ) : ?>
 							if ( \has_post_thumbnail() ) {
 								\the_post_thumbnail( 'avatar' );
 							} else {
-								echo \get_avatar( (string) \get_post_meta( (int) \get_the_ID(), '_orbis_email', true ), 60 );
+								echo \get_avatar( (string) \get_post_meta( (int) \get_the_ID(), '_orbis_contact_email', true ), 60 );
 							}
 
 							?>
@@ -65,7 +65,7 @@ if ( $query->have_posts() ) : ?>
 							);
 						}
 
-						$email = \get_post_meta( (int) \get_the_ID(), '_orbis_email', true );
+						$email = \get_post_meta( (int) \get_the_ID(), '_orbis_contact_email', true );
 
 						if ( ! empty( $email ) ) {
 							\printf(
@@ -75,14 +75,7 @@ if ( $query->have_posts() ) : ?>
 							);
 						}
 
-						$phone_numbers = \array_filter(
-							[
-								\get_post_meta( (int) \get_the_ID(), '_orbis_phone_number', true ),
-								\get_post_meta( (int) \get_the_ID(), '_orbis_mobile_number', true ),
-							]
-						);
-
-						$phone_number = \reset( $phone_numbers );
+						$phone_number = \get_post_meta( (int) \get_the_ID(), '_orbis_contact_phone', true );
 
 						if ( ! empty( $phone_number ) ) {
 							\printf(
