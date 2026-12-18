@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- 
+### Added
+
+- Added the `orbis-organizations/search`, `orbis-organizations/get` and `orbis-organizations/comment` abilities, also as Orbis MCP server tools. An organization can be looked up by post ID, slug or URL.
 
 ## [1.0.0]
 

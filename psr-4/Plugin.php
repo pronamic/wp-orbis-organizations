@@ -45,6 +45,9 @@ final class Plugin {
 
 		new ContentTypes();
 		new TemplateController();
+		new CommentsController();
+
+		( new AbilitiesController() )->setup();
 
 		if ( \is_admin() ) {
 			new AdminOrganizationPostType();

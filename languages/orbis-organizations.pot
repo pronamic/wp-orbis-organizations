@@ -9,13 +9,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-05T17:24:37+00:00\n"
+"POT-Creation-Date: 2026-12-18T10:11:03+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: orbis-organizations\n"
 
 #. Plugin Name of the plugin
 #: orbis-organizations.php:11
+#: psr-4/AbilitiesController.php:64
 msgid "Orbis Organizations"
 msgstr ""
 
@@ -39,87 +40,282 @@ msgstr ""
 msgid "https://www.pronamic.eu/"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:56
+#: admin/meta-box-organization-details.php:55
 msgid "Orbis ID"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:64
+#: admin/meta-box-organization-details.php:63
 #: psr-4/AdminOrganizationPostType.php:46
+#: templates/organization-details.php:104
 msgid "Registration Number"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:72
+#: admin/meta-box-organization-details.php:71
+#: templates/organization-details.php:138
 msgid "VAT Number"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:80
-msgid "E-Mail"
-msgstr ""
-
-#: admin/meta-box-organization-details.php:88
+#: admin/meta-box-organization-details.php:79
+#: templates/organization-details.php:79
 msgid "Accounting E-Mail"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:96
+#: admin/meta-box-organization-details.php:87
+#: templates/organization-details.php:88
 msgid "Invoice E-Mail"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:104
+#: admin/meta-box-organization-details.php:95
+#: templates/organization-details.php:97
 msgid "Invoice reference"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:112
+#: admin/meta-box-organization-details.php:103
+#: templates/organization-details.php:57
 msgid "Website"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:120
-#: admin/meta-box-organization-details.php:123
+#: admin/meta-box-organization-details.php:111
+#: admin/meta-box-organization-details.php:114
 #: psr-4/AdminOrganizationPostType.php:44
+#: templates/archive-orbis_organization.php:36
+#: templates/organization-details.php:46
 msgid "Address"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:125
+#: admin/meta-box-organization-details.php:116
 msgid "Postcode"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:126
+#: admin/meta-box-organization-details.php:117
 msgid "City"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:128
+#: admin/meta-box-organization-details.php:119
 msgid "Country"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:133
+#: admin/meta-box-organization-details.php:124
+#: templates/organization-details.php:145
 msgid "IBAN"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:141
+#: admin/meta-box-organization-details.php:132
 msgid "Twitter Username:"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:149
+#: admin/meta-box-organization-details.php:140
 msgid "Facebook URL:"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:157
+#: admin/meta-box-organization-details.php:148
 msgid "LinkedIn URL:"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:165
+#: admin/meta-box-organization-details.php:156
+#: templates/organization-details.php:152
 msgid "Payment Method"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:177
+#: admin/meta-box-organization-details.php:168
 msgid "— Select Payment Method —"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:189
+#: admin/meta-box-organization-details.php:180
+#: templates/organization-details.php:159
 msgid "Invoice Shipping Method"
 msgstr ""
 
-#: admin/meta-box-organization-details.php:201
+#: admin/meta-box-organization-details.php:192
 msgid "— Select Invoice Shipping Method —"
+msgstr ""
+
+#: psr-4/AbilitiesController.php:65
+msgid "Abilities for working with Orbis organizations."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:91
+msgid "Media type of the link target, for example \"text/html\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:102
+msgid "ID of the AI provider, for example \"anthropic\", \"openai\" or \"google\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:107
+msgid "Name of the AI provider, for example \"Anthropic\", \"OpenAI\" or \"Google\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:111
+msgid "ID of the AI model, for example \"claude-opus-4-1\", \"gpt-5\" or \"gemini-2.5-pro\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:116
+msgid "Name of the AI model, for example \"Claude Opus 4.1\", \"GPT-5\" or \"Gemini 2.5 Pro\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:124
+msgid "Post ID of the organization, the post_id in the orbis-organizations/search output."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:133
+msgid "HAL links of the organization. Each link has an href and a title that describes what the link is for."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:142
+msgid "ID of the organization in the Orbis organizations table."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:146
+msgid "ID of the contact in Orbis Contacts."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:152
+msgid "Description of the organization as block editor (Gutenberg) markup. In orbis-organizations/search results this is shortened to a plain text excerpt without markup."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:156
+msgid "Email addresses of the organization from Orbis Contacts, each with a label."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:167
+msgid "Phone numbers of the organization from Orbis Contacts, each with the number as entered (input), a label and the number standardized to E.164 (e164, null when it could not be standardized)."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:179
+msgid "Chamber of Commerce (KvK) registration number."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:185
+msgid "Email address to send invoices to."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:189
+msgid "Reference to mention on invoices."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:204
+msgid "Whether the organization is archived."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:208
+msgid "Persons connected to the organization, with the note of the connection. These persons do not necessarily work at the organization. Not included in orbis-organizations/search results."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:226
+msgid "WordPress users connected to the organization. Not included in orbis-organizations/search results."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:262
+msgid "Search organizations"
+msgstr ""
+
+#: psr-4/AbilitiesController.php:263
+msgid "Searches Orbis organizations (customers, suppliers and other companies or institutions) and returns their contact, address and invoice details. Without a search term all organizations are returned, ordered by name. Use orbis-organizations/get for the full description and the connected persons of an organization, and orbis/search-comments for the comments of an organization."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:271
+msgid "Search term, matched against the name, the slug, the email addresses, the phone numbers, the registration number, the VAT number, the website, the city and the accounting and invoice email addresses."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:275
+msgid "Sort the organizations by name, creation date or modification date."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:281
+msgid "Sort order. Defaults to ascending for the name and descending for the dates."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:286
+msgid "Maximum number of organizations to return."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:293
+msgid "Page of results to return."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:328
+msgid "Get organization"
+msgstr ""
+
+#: psr-4/AbilitiesController.php:329
+msgid "Returns a single Orbis organization with the full description, the connected persons and the connected users. Pass exactly one of post_id, slug or url: a link to an Orbis organization page that the user pastes can be passed as url."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:337
+msgid "Slug of the organization, for example \"stichting-wender\"."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:342
+msgid "URL of the Orbis page of the organization, for example a link the user pasted."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:365
+msgid "Comment on organization"
+msgstr ""
+
+#: psr-4/AbilitiesController.php:366
+msgid "Adds a comment from the current user to an Orbis organization, for example a summary of an email or a note about a conversation. AI assistants must always pass their AI provider and model in the ai input. Use orbis-organizations/search or orbis-organizations/get to find the post ID of the organization and orbis/search-comments for the existing comments of an organization. To attach a file to the organization, use orbis/upload-media or orbis/create-upload-link with the post ID of the organization."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:375
+msgid "Text of the comment."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:380
+msgid "The AI provider and model that wrote this comment. AI assistants must always provide this, with the exact provider and model they run on, so that it is clear which comments were written by which AI model."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:536
+msgid "Pass exactly one of post_id, slug or url."
+msgstr ""
+
+#. translators: %s: slug or URL
+#: psr-4/AbilitiesController.php:553
+#, php-format
+msgid "Organization %s not found."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:589
+msgid "Comments are closed for this organization."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:595
+msgid "The comment text is required."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:629
+msgid "The comment could not be added."
+msgstr ""
+
+#. translators: %d: post ID
+#: psr-4/AbilitiesController.php:702
+#, php-format
+msgid "Organization with post ID %d not found."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:744
+msgid "The AI provider and model are required: pass the provider_id and model_id of the exact AI provider and model you run on in the ai input."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:827
+msgid "Orbis page of this organization. Show this link to the user so they can open the organization directly."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:837
+msgid "WordPress admin page to edit this organization."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:990
+msgid "Orbis page of the person."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:1041
+msgid "Web page of the comment. Show this link to the user so they can open the comment directly."
+msgstr ""
+
+#: psr-4/AbilitiesController.php:1046
+msgid "Orbis page of the organization."
 msgstr ""
 
 #: psr-4/AdminOrganizationPostType.php:43
@@ -127,10 +323,12 @@ msgid "Title"
 msgstr ""
 
 #: psr-4/AdminOrganizationPostType.php:45
+#: templates/archive-orbis_organization.php:37
 msgid "Online"
 msgstr ""
 
 #: psr-4/AdminOrganizationPostType.php:47
+#: templates/archive-orbis_organization.php:38
 msgid "Author"
 msgstr ""
 
@@ -142,28 +340,42 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: psr-4/AdminOrganizationPostType.php:133
+#: psr-4/AdminOrganizationPostType.php:137
 msgid "Organization Details"
+msgstr ""
+
+#. translators: %s: AI provider.
+#. translators: %s: AI model.
+#: psr-4/CommentsController.php:68
+#: psr-4/CommentsController.php:74
+#, php-format
+msgid "Written with AI by %s."
+msgstr ""
+
+#. translators: 1: AI model, 2: AI provider.
+#: psr-4/CommentsController.php:80
+#, php-format
+msgid "Written with AI by %1$s (%2$s)."
 msgstr ""
 
 #: psr-4/ContentTypes.php:36
 #: psr-4/ContentTypes.php:52
-#: psr-4/Plugin.php:235
-#: psr-4/Plugin.php:270
+#: psr-4/Plugin.php:238
+#: psr-4/Plugin.php:273
 #: templates/person-organizations.php:21
 msgid "Organizations"
 msgstr ""
 
 #: psr-4/ContentTypes.php:37
-#: psr-4/Plugin.php:247
-#: psr-4/Plugin.php:289
+#: psr-4/Plugin.php:250
+#: psr-4/Plugin.php:292
 msgid "Organization"
 msgstr ""
 
 #: psr-4/ContentTypes.php:38
 #: psr-4/ContentTypes.php:39
-#: psr-4/Plugin.php:250
-#: psr-4/Plugin.php:292
+#: psr-4/Plugin.php:253
+#: psr-4/Plugin.php:295
 msgid "Add Organization"
 msgstr ""
 
@@ -172,8 +384,8 @@ msgid "Edit Organization"
 msgstr ""
 
 #: psr-4/ContentTypes.php:41
-#: psr-4/Plugin.php:251
-#: psr-4/Plugin.php:293
+#: psr-4/Plugin.php:254
+#: psr-4/Plugin.php:296
 msgid "New Organization"
 msgstr ""
 
@@ -190,8 +402,8 @@ msgid "Search Organizations"
 msgstr ""
 
 #: psr-4/ContentTypes.php:45
-#: psr-4/Plugin.php:249
-#: psr-4/Plugin.php:291
+#: psr-4/Plugin.php:252
+#: psr-4/Plugin.php:294
 msgid "No organizations found."
 msgstr ""
 
@@ -267,88 +479,105 @@ msgstr ""
 msgid "A link to an organization."
 msgstr ""
 
-#: psr-4/ContentTypes.php:83
+#: psr-4/ContentTypes.php:84
 msgctxt "slug"
 msgid "organizations"
 msgstr ""
 
-#: psr-4/Plugin.php:236
-#: templates/organization-users.php:32
+#: psr-4/Plugin.php:239
+#: templates/single-orbis_organization.php:45
 msgid "Users"
 msgstr ""
 
-#: psr-4/Plugin.php:239
+#: psr-4/Plugin.php:242
 msgid "User"
 msgstr ""
 
-#: psr-4/Plugin.php:240
+#: psr-4/Plugin.php:243
 msgid "Search user"
 msgstr ""
 
-#: psr-4/Plugin.php:241
+#: psr-4/Plugin.php:244
 msgid "No users found."
 msgstr ""
 
-#: psr-4/Plugin.php:242
+#: psr-4/Plugin.php:245
 msgid "Add User"
 msgstr ""
 
-#: psr-4/Plugin.php:243
+#: psr-4/Plugin.php:246
 msgid "New User"
 msgstr ""
 
-#: psr-4/Plugin.php:244
+#: psr-4/Plugin.php:247
 msgid "Add New User"
 msgstr ""
 
-#: psr-4/Plugin.php:248
-#: psr-4/Plugin.php:290
+#: psr-4/Plugin.php:251
+#: psr-4/Plugin.php:293
 msgid "Search organization"
 msgstr ""
 
-#: psr-4/Plugin.php:252
-#: psr-4/Plugin.php:294
+#: psr-4/Plugin.php:255
+#: psr-4/Plugin.php:297
 msgid "Add New Organization"
 msgstr ""
 
+#: psr-4/Plugin.php:274
+#: templates/single-orbis_organization.php:37
+msgid "Persons"
+msgstr ""
 
-#: psr-4/Plugin.php:275
+#: psr-4/Plugin.php:278
 msgid "Note"
 msgstr ""
 
-#: psr-4/Plugin.php:280
+#: psr-4/Plugin.php:283
 msgid "Person"
 msgstr ""
 
-#: psr-4/Plugin.php:281
+#: psr-4/Plugin.php:284
 msgid "Search person"
 msgstr ""
 
-#: psr-4/Plugin.php:282
+#: psr-4/Plugin.php:285
 msgid "No persons found."
 msgstr ""
 
-#: psr-4/Plugin.php:283
+#: psr-4/Plugin.php:286
 msgid "Add Person"
 msgstr ""
 
-#: psr-4/Plugin.php:284
+#: psr-4/Plugin.php:287
 msgid "New Person"
 msgstr ""
 
-#: psr-4/Plugin.php:285
+#: psr-4/Plugin.php:288
 msgid "Add New Person"
 msgstr ""
 
-#: psr-4/Plugin.php:286
+#: psr-4/Plugin.php:289
 msgid "Please note: these are persons who do not necessarily work at this organization. Handle the removal of connected persons with great care. In many cases, deleting connected persons is not desirable."
 msgstr ""
 
-#: psr-4/Plugin.php:295
+#: psr-4/Plugin.php:298
 msgid "Please note: this person does not necessarily work at these organizations. Handle the removal of connected organizations with great care. In many cases, deleting connected organizations is not desirable."
 msgstr ""
 
-#: templates/organization-persons.php:109
+#: templates/archive-orbis_organization.php:35
+msgid "Name"
+msgstr ""
+
+#: templates/archive-orbis_organization.php:39
+#: templates/single-orbis_organization.php:91
+msgid "Actions"
+msgstr ""
+
+#: templates/organization-details.php:66
+msgid "E-Mail"
+msgstr ""
+
+#: templates/organization-persons.php:102
 msgid "No persons connected."
 msgstr ""
 
@@ -380,19 +609,6 @@ msgstr ""
 msgid "Posted by"
 msgstr ""
 
-#: templates/single-orbis_organization.php:91
-msgid "Actions"
-msgstr ""
-
 #: templates/single-orbis_organization.php:92
 msgid "Edit"
-msgstr ""
-
-#: psr-4/Plugin.php:271
-#: templates/single-orbis_organization.php:37
-msgid "Persons"
-msgstr ""
-
-#: templates/archive-orbis_organization.php:35
-msgid "Name"
 msgstr ""
